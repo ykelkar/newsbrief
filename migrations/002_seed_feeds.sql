@@ -1,0 +1,43 @@
+BEGIN;
+
+INSERT INTO feeds (url, name, ownership_group) VALUES
+    ('https://feeds.bbci.co.uk/news/rss.xml', 'BBC News - Top Stories', 'bbc'),
+    ('https://feeds.bbci.co.uk/news/world/rss.xml', 'BBC News - World', 'bbc'),
+    ('https://feeds.bbci.co.uk/news/business/rss.xml', 'BBC News - Business', 'bbc'),
+    ('https://feeds.bbci.co.uk/news/technology/rss.xml', 'BBC News - Technology', 'bbc'),
+    ('https://feeds.npr.org/1001/rss.xml', 'NPR - News', 'npr'),
+    ('https://feeds.npr.org/1004/rss.xml', 'NPR - World', 'npr'),
+    ('https://feeds.npr.org/1014/rss.xml', 'NPR - Politics', 'npr'),
+    ('https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml', 'NYT - Home Page', 'nyt'),
+    ('https://rss.nytimes.com/services/xml/rss/nyt/World.xml', 'NYT - World', 'nyt'),
+    ('https://rss.nytimes.com/services/xml/rss/nyt/Business.xml', 'NYT - Business', 'nyt'),
+    ('https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml', 'NYT - Technology', 'nyt'),
+    ('https://www.theguardian.com/international/rss', 'The Guardian - International', 'guardian'),
+    ('https://www.theguardian.com/business/rss', 'The Guardian - Business', 'guardian'),
+    ('https://www.theguardian.com/technology/rss', 'The Guardian - Technology', 'guardian'),
+    ('https://feeds.washingtonpost.com/rss/world', 'Washington Post - World', 'washington-post'),
+    ('https://feeds.washingtonpost.com/rss/national', 'Washington Post - National', 'washington-post'),
+    ('https://feeds.washingtonpost.com/rss/business', 'Washington Post - Business', 'washington-post'),
+    ('https://feeds.content.dowjones.io/public/rss/RSSWorldNews', 'WSJ - World News', 'news-corp'),
+    ('https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness', 'WSJ - US Business', 'news-corp'),
+    ('https://www.aljazeera.com/xml/rss/all.xml', 'Al Jazeera', 'al-jazeera'),
+    ('https://www.cbsnews.com/latest/rss/main', 'CBS News', 'paramount'),
+    ('https://abcnews.go.com/abcnews/topstories', 'ABC News - Top Stories', 'disney'),
+    ('https://feeds.nbcnews.com/nbcnews/public/news', 'NBC News', 'comcast'),
+    ('https://www.cnbc.com/id/100003114/device/rss/rss.html', 'CNBC - Top News', 'comcast'),
+    ('https://feeds.skynews.com/feeds/rss/world.xml', 'Sky News - World', 'comcast'),
+    ('https://moxie.foxnews.com/google-publisher/latest.xml', 'Fox News', 'fox'),
+    ('https://www.politico.com/rss/politicopicks.xml', 'Politico - Picks', 'axel-springer'),
+    ('https://api.axios.com/feed/', 'Axios', 'axios'),
+    ('https://rss.dw.com/rdf/rss-en-all', 'Deutsche Welle', 'deutsche-welle'),
+    ('https://www.france24.com/en/rss', 'France 24', 'france-medias-monde'),
+    ('https://www.theverge.com/rss/index.xml', 'The Verge', 'vox-media'),
+    ('https://feeds.arstechnica.com/arstechnica/index', 'Ars Technica', 'conde-nast'),
+    ('https://www.wired.com/feed/rss', 'Wired', 'conde-nast'),
+    ('https://techcrunch.com/feed/', 'TechCrunch', 'techcrunch'),
+    ('https://feeds.bloomberg.com/markets/news.rss', 'Bloomberg - Markets', 'bloomberg'),
+    ('https://www.latimes.com/world-nation/rss2.0.xml', 'LA Times - World & Nation', 'la-times'),
+    ('https://rssfeeds.usatoday.com/usatoday-NewsTopStories', 'USA Today - Top Stories', 'gannett')
+ON CONFLICT (url) DO NOTHING;
+
+COMMIT;
